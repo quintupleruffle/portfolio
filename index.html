@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="I'm Anthony Landrove-Cantarero, a UMBC computer science student interested in offensive security and network systems.">
+    <title>Anthony Landrove-Cantarero | Computer Science & Security</title>
+    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Anthony Landrove-Cantarero, home">AL<span class="brand-mark">/</span>C</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#resume">Résumé</a>
+          <a class="nav-contact" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> UMBC · COMPUTER SCIENCE · CYBERSECURITY</p>
+          <h1 id="hero-title">Anthony<br><span>Landrove-Cantarero.</span></h1>
+          <p class="hero-lead">I’m a computer science student at UMBC, and I’m interested in offensive security.</p>
+          <p class="hero-detail">Most of my hands-on work so far has come from class projects. I’ve built a TCP service and worked through network security labs, which has made me want to spend more time testing real systems and understanding how they behave. I expect to graduate in May 2027.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">See my projects</a>
+            <a class="button button-secondary" href="Anthony-Landrove-Cantarero-Resume.pdf" target="_blank" rel="noopener noreferrer">View résumé</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="server-racks.jpg" alt="Photograph of server racks and network equipment in a data center" width="1400" height="933" fetchpriority="high">
+          <figcaption>Network infrastructure · illustrative photograph</figcaption>
+        </figure>
+        <a class="scroll-cue" href="#about">Scroll to learn more <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <section id="about" class="section shell about-section" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">ABOUT</p>
+          <h2 id="about-title">About me</h2>
+        </div>
+        <div class="about-copy">
+          <p>I’m pursuing a B.S. in Computer Science at UMBC on the cybersecurity track. I expect to graduate in May 2027. I’m most interested in offensive security and vulnerability research. I like spending time figuring out how a system is supposed to work first, because that helps me tell when something is actually wrong.</p>
+          <p>My experience is mostly from coursework right now. In those classes, I’ve built a network service in C++ and tested security policies in Linux labs. I’m looking for an internship or an entry-level role where I can get more practice and learn from people who do this work every day.</p>
+          <div class="about-facts">
+            <div><span>EDUCATION</span><strong>UMBC · Computer Science</strong></div>
+            <div><span>EXPECTED GRADUATION</span><strong>May 2027</strong></div>
+            <div><span>CERTIFICATION</span><strong>CompTIA Security+</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section work-section" aria-labelledby="work-title">
+        <div class="shell">
+          <div class="section-heading work-heading">
+            <div><p class="section-kicker">COURSE WORK</p><h2 id="work-title">Selected projects</h2></div>
+            <p>These are two projects from my classes that I think best show what I’ve worked on. The diagrams are just a way to explain the designs; they are not screenshots or published assignment code.</p>
+          </div>
+
+          <article class="project" aria-labelledby="project-one-title">
+            <div class="project-visual project-visual-network">
+              <div class="project-photo"><img src="network-switch.jpg" alt="Photograph of an Ethernet switch with two connected cables" width="1400" height="933" loading="lazy"><span>Illustrative photograph</span></div>
+              <div class="visual-top"><span>NETWORK SERVICE / DESIGN VIEW</span><span>CMSC 481</span></div>
+              <svg viewBox="0 0 560 330" role="img" aria-labelledby="network-svg-title network-svg-description">
+                <title id="network-svg-title">TCP Dictionary Service design</title>
+                <desc id="network-svg-description">My TCP client sends requests to a JSON-backed dictionary server. I built sequential, forked, and select-based versions of the server.</desc>
+                <path class="svg-line" d="M95 165H218M342 165H465"/>
+                <circle class="svg-orbit" cx="280" cy="165" r="113"/>
+                <rect class="svg-box" x="26" y="127" width="140" height="76" rx="6"/>
+                <rect class="svg-box svg-box-main" x="211" y="120" width="138" height="90" rx="6"/>
+                <rect class="svg-box" x="396" y="127" width="140" height="76" rx="6"/>
+                <text class="svg-label" x="96" y="159" text-anchor="middle">TCP CLIENT</text>
+                <text class="svg-sub" x="96" y="181" text-anchor="middle">request / response</text>
+                <text class="svg-label" x="280" y="154" text-anchor="middle">C++ SERVER</text>
+                <text class="svg-sub" x="280" y="179" text-anchor="middle">3 concurrency models</text>
+                <text class="svg-label" x="466" y="159" text-anchor="middle">DICTIONARY</text>
+                <text class="svg-sub" x="466" y="181" text-anchor="middle">JSON-backed data</text>
+                <circle class="svg-point" cx="182" cy="165" r="5"/><circle class="svg-point" cx="378" cy="165" r="5"/>
+              </svg>
+              <span class="visual-note">Conceptual architecture · not a software screenshot</span>
+            </div>
+            <div class="project-copy">
+              <p class="project-meta">MAY 2026 <span></span> NETWORKING / C++</p>
+              <h3 id="project-one-title">TCP Dictionary Service</h3>
+              <p>I built a client and dictionary server that exchange word queries over TCP. I implemented three seperate server versions so I could compare sequential handling, a process per client, and <code>select</code>-based multiplexing. The dictionary data came from JSON.</p>
+              <div class="project-detail"><span>MY ROLE</span><p>I wrote the C++ client and the three server versions. I tested them with multiple clients, words that were not in the dictionary, and clients disconnecting. Running the same basic tests on each version let me compare how they behaved.</p></div>
+              <div class="tags" aria-label="Tools used"><span>C++</span><span>POSIX sockets</span><span>select</span><span>JSON</span></div>
+            </div>
+          </article>
+
+          <article class="project project-reverse" aria-labelledby="project-two-title">
+            <div class="project-visual project-visual-security">
+              <div class="visual-top"><span>SECURITY POLICY / DESIGN VIEW</span><span>CMSC 487</span></div>
+              <svg viewBox="0 0 560 330" role="img" aria-labelledby="firewall-svg-title firewall-svg-description">
+                <title id="firewall-svg-title">Distributed firewall lab design</title>
+                <desc id="firewall-svg-description">Two branch networks pass through firewall policy controls, with test traffic checked against allowed and blocked cases.</desc>
+                <path class="svg-line" d="M96 155H214M346 155H464M280 194V258"/>
+                <rect class="svg-box" x="26" y="119" width="140" height="74" rx="6"/>
+                <rect class="svg-box svg-box-main" x="210" y="107" width="140" height="97" rx="6"/>
+                <rect class="svg-box" x="394" y="119" width="140" height="74" rx="6"/>
+                <rect class="svg-box svg-box-small" x="205" y="258" width="150" height="45" rx="6"/>
+                <text class="svg-label" x="96" y="151" text-anchor="middle">BRANCH A</text>
+                <text class="svg-sub" x="96" y="173" text-anchor="middle">lab network</text>
+                <text class="svg-label" x="280" y="145" text-anchor="middle">POLICY</text>
+                <text class="svg-sub" x="280" y="169" text-anchor="middle">default deny</text>
+                <text class="svg-label" x="464" y="151" text-anchor="middle">BRANCH B</text>
+                <text class="svg-sub" x="464" y="173" text-anchor="middle">lab network</text>
+                <text class="svg-label" x="280" y="286" text-anchor="middle">TRAFFIC CHECKS</text>
+                <circle class="svg-point" cx="187" cy="155" r="5"/><circle class="svg-point" cx="372" cy="155" r="5"/>
+              </svg>
+              <span class="visual-note">Conceptual architecture · not a software screenshot</span>
+            </div>
+            <div class="project-copy">
+              <p class="project-meta">OCTOBER 2026 <span></span> NETWORK SECURITY / LINUX</p>
+              <h3 id="project-two-title">Distributed Firewall &amp; Tunneling Lab</h3>
+              <p>This was a team lab where we set up firewalls for two branch networks. We started with a default-deny policy, then tested which connections got through and which ones were blocked. We also looked at how tunneling interacted with the policy.</p>
+              <div class="project-detail"><span>MY ROLE</span><p>My part was writing and testing Bash and <code>iptables</code> rules for the branch firewalls. I used traffic captures to check whether the rules were actually behaving the way I expected.</p></div>
+              <div class="tags" aria-label="Tools used"><span>Linux</span><span>Docker</span><span>Bash</span><span>iptables</span><span>tcpdump</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="resume" class="section shell resume-section" aria-labelledby="resume-title">
+        <div class="section-heading"><p class="section-kicker">BACKGROUND</p><h2 id="resume-title">Résumé</h2></div>
+        <div class="resume-grid">
+          <div class="resume-block"><span class="resume-number">01</span><h3>Education</h3><p>B.S. in Computer Science, cybersecurity track<br>University of Maryland, Baltimore County<br>Expected May 2027</p></div>
+          <div class="resume-block"><span class="resume-number">02</span><h3>Technical experience</h3><p>Most of my technical work so far has been through class. I built a network service in C++ and worked with Linux firewalls and traffic captures in security labs. The projects above go into what I did for each one.</p></div>
+          <div class="resume-block"><span class="resume-number">03</span><h3>Skills &amp; certification</h3><p>C++, Python, Linux, Bash, POSIX sockets, Docker, <code>iptables</code>, and <code>tcpdump</code>. CompTIA Security+ certified.</p></div>
+        </div>
+        <a class="button button-secondary resume-download" href="Anthony-Landrove-Cantarero-Resume.pdf" target="_blank" rel="noopener noreferrer">View résumé PDF</a>
+      </section>
+
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <div class="shell contact-inner">
+          <div><p class="section-kicker">CONTACT</p><h2 id="contact-title">Get in touch</h2><p>I’m looking for an internship or an entry-level role where I can do more security work and keep learning. Offensive security and vulnerability research are the areas I’m most interested in.</p></div>
+          <div class="contact-links">
+            <a href="mailto:anthonylandrove@outlook.com"><span>EMAIL</span><strong>anthonylandrove@outlook.com</strong><span class="link-corner" aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/anthony-landrove-cantarero/" target="_blank" rel="noopener noreferrer"><span>CONNECT</span><strong>LinkedIn profile</strong><span class="link-corner" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/quintupleruffle" target="_blank" rel="noopener noreferrer"><span>EXPLORE</span><strong>GitHub profile</strong><span class="link-corner" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="shell footer-inner"><span>© <span id="year">2026</span> Anthony Landrove-Cantarero</span><span class="photo-credit">Photos: <a href="https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0" target="_blank" rel="noopener noreferrer">Kevin Ache</a> and <a href="https://unsplash.com/photos/a-network-switch-with-ethernet-cables-connected-vE5AKQRUs7c" target="_blank" rel="noopener noreferrer">User_Pascal</a> / Unsplash</span><a href="#top">Back to top ↑</a></div></footer>
+  </body>
+</html>
